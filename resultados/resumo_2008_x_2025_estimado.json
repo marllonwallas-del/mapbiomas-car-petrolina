@@ -1,0 +1,67 @@
+{
+ "todos_AT_PE": {
+  "imoveis": 10879,
+  "vn_2008_est_mediana_pct": 73.75741074550442,
+  "vn_2025_est_mediana_pct": 51.929246822972274,
+  "vn_2025_mapbiomas_mediana_pct": 51.30284792891234,
+  "imoveis_com_perda_ge_1ha": 5704,
+  "perda_est_ha_soma_sem_dissolver": 56926.715878311705,
+  "delta_vn_est_ha_soma": -42894.88273994344,
+  "supressao_provavel": 3916,
+  "area_supressao_provavel_ha": 46278.995441964886,
+  "confianca_baixa": 784,
+  "vn_2008_est_ha_soma_sem_dissolver": 278287.94971609965,
+  "vn_2025_est_ha_soma_sem_dissolver": 235393.06697615617
+ },
+ "ate_4_MF": {
+  "imoveis": 10761,
+  "vn_2008_est_mediana_pct": 73.49158858435449,
+  "vn_2025_est_mediana_pct": 51.540980649468096,
+  "vn_2025_mapbiomas_mediana_pct": 50.96054664468775,
+  "imoveis_com_perda_ge_1ha": 5590,
+  "perda_est_ha_soma_sem_dissolver": 51887.808881883924,
+  "delta_vn_est_ha_soma": -39244.26011930779,
+  "supressao_provavel": 3877,
+  "area_supressao_provavel_ha": 42939.557340842926,
+  "confianca_baixa": 772,
+  "vn_2008_est_ha_soma_sem_dissolver": 239141.23747970365,
+  "vn_2025_est_ha_soma_sem_dissolver": 199896.97736039586
+ },
+ "acima_4_MF": {
+  "imoveis": 118,
+  "vn_2008_est_mediana_pct": 90.22322026570745,
+  "vn_2025_est_mediana_pct": 78.32048070572077,
+  "vn_2025_mapbiomas_mediana_pct": 78.72787762326385,
+  "imoveis_com_perda_ge_1ha": 114,
+  "perda_est_ha_soma_sem_dissolver": 5038.906996427778,
+  "delta_vn_est_ha_soma": -3650.6226206356455,
+  "supressao_provavel": 39,
+  "area_supressao_provavel_ha": 3339.4381011219534,
+  "confianca_baixa": 12,
+  "vn_2008_est_ha_soma_sem_dissolver": 39146.71223639597,
+  "vn_2025_est_ha_soma_sem_dissolver": 35496.089615760335
+ },
+ "uniao_AT_PE_dentro_municipio": {
+  "perda_ha": 49696.9416236491,
+  "ganho_ha": 12596.261177304952,
+  "nat_estavel_ha": 205237.99637421573,
+  "outro_estavel_ha": 88682.83500740741,
+  "area_com_estimativa_ha": 356214.0341825772,
+  "vn_2008_est_ha": 254934.93799786482,
+  "vn_2025_est_ha": 217834.25755152068,
+  "vn_2008_est_pct": 71.5679096088612,
+  "vn_2025_est_pct": 61.15263202680833
+ },
+ "municipio": {
+  "perda_ha": 60231.52058259206,
+  "ganho_ha": 16098.79560578145,
+  "nat_estavel_ha": 257598.87187125217,
+  "outro_estavel_ha": 115945.32656411048,
+  "area_com_estimativa_ha": 449874.51462373615,
+  "vn_2008_est_ha": 317830.3924538442,
+  "vn_2025_est_ha": 273697.6674770336,
+  "vn_2008_est_pct": 70.64867693598283,
+  "vn_2025_est_pct": 60.83866913553606
+ },
+ "n_imoveis_AT_PE_vn_2008_est_zero": 874
+}

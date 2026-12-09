@@ -1,0 +1,111 @@
+ponto,ref2008,ref2025,conf,obs
+P001,N,D,m,2008 textura uniforme escura; 2025 centro na borda de talhoes
+P002,O,D,b,2008 padrao de talhoes e linha clara; 2025 faixa verde escura junto a canal
+P003,N,N,a,caatinga com trilhas
+P004,O,O,a,solo exposto e irrigado perto do rio
+P005,N,D,b,2008 mancha escura entre polígonos claros; 2025 borda de area limpa
+P006,O,O,m,poligono claro angular
+P007,O,N,b,2008 mancha clara no centro; 2025 borda de talhao
+P008,N,N,m,abaixo de talhoes irrigados
+P009,O,O,m,talhoes
+P010,O,O,m,area limpa com benfeitorias
+P011,N,N,a,
+P012,N,N,a,
+P013,N,N,m,
+P014,N,N,b,tiras claras ao lado
+P015,N,N,a,
+P016,O,O,b,borda de poligonos claros
+P017,N,N,a,
+P018,N,N,a,
+P019,N,N,b,
+P020,N,N,b,
+P021,N,O,m,2025 centro em talhao irrigado; 2008 area escura
+P022,O,O,a,agricultura irrigada
+P023,N,O,b,2008 escuro com poligono claro abaixo; 2025 borda de area clara
+P024,O,O,b,2008 mancha clara/benfeitorias
+P025,N,N,b,trilhas e faixas claras proximas
+P026,O,O,a,talhao irrigado
+P027,N,N,a,
+P028,O,O,a,solo exposto amplo
+P029,N,N,b,drenagem com pequena mancha clara
+P030,N,N,a,
+P031,N,O,b,borda de talhao irrigado
+P032,N,N,m,
+P033,O,O,m,poligono claro limpo
+P034,O,O,b,mosaico de poligonos claros e escuros
+P035,N,D,b,faixas claras
+P036,N,N,b,
+P037,O,O,a,agua (rio)
+P038,O,O,b,borda de poligono claro
+P039,N,O,m,2008 escuro; 2025 grande area irrigada clara
+P040,N,O,b,abaixo de talhoes irrigados
+P041,D,N,b,2008 mancha clara degradê
+P042,N,O,b,junção de trilhas ao lado de campo
+P043,N,N,a,
+P044,O,D,b,mancha clara irregular em 2008; 2025 junção de polígonos
+P045,O,O,b,mancha clara irregular
+P046,D,D,b,centro sobre linha entre mata escura e poligono claro
+P047,N,N,a,
+P048,O,O,b,2008 tom alaranjado (solo); 2025 grande area limpa
+P049,O,O,m,entre talhoes
+P050,D,N,b,2008 bruma/nuvem fina
+P051,N,N,b,manchas claras (afloramento?)
+P052,O,O,b,2008 area clara com pontos; 2025 area urbana
+P053,D,N,b,faixas claras
+P054,N,D,b,tom alaranjado moderado; 2025 junção
+P055,O,O,b,2008 padrao em xadrez (lotes); 2025 povoado
+P056,N,N,a,
+P057,N,N,b,faixas claras (aceiros)
+P058,N,N,a,
+P059,N,N,b,
+P060,N,N,b,2008 bruma leve
+P061,N,N,a,
+P062,D,O,b,2008 centro na borda entre area clara e escura
+P063,D,O,b,2008 tom uniforme sem textura
+P064,O,O,a,agricultura irrigada
+P065,N,N,a,
+P066,N,D,b,junção de trilhas
+P067,N,N,b,mancha alaranjada em trilha
+P068,O,O,b,povoado
+P069,N,N,a,
+P070,O,O,b,entre talhoes e canal
+P071,N,D,m,2025 area clara cercada
+P072,N,O,b,2025 mancha clara logo abaixo do centro
+P073,D,O,b,2008 borda de pequena mancha clara
+P074,D,O,b,2008 mosaico claro/escuro
+P075,N,N,b,faixa clara curva ao lado
+P076,D,O,b,2008 sem textura; 2025 mineracao/escavacao
+P077,O,O,a,talhoes irrigados
+P078,N,N,a,
+P079,N,D,b,2008 faixa clara entre drenagens verdes; 2025 junção de clareiras
+P080,D,O,b,2008 blocos retangulares escuros e faixas claras
+P081,N,N,a,
+P082,N,O,b,2025 grande polígono claro
+P083,D,O,b,2008 borda de grande pivô claro
+P084,O,O,a,entre talhoes irrigados
+P085,O,O,m,faixa parda entre talhoes
+P086,O,O,a,agua (rio)
+P087,N,N,b,2008 mancha de bruma/halo
+P088,O,O,m,area clara ampla
+P089,N,N,b,
+P090,O,O,a,margem do rio com talhoes
+P091,N,D,b,borda de aceiro/estrada
+P092,D,O,b,2008 marrom ao lado de talhoes
+P093,N,N,b,solo claro/pedregoso
+P094,N,D,b,2025 linhas claras proximas
+P095,N,O,m,2025 grande poligono claro
+P096,N,O,m,2025 grande poligono claro
+P097,O,O,m,pivo/area clara
+P098,O,O,a,pivo central
+P099,N,N,b,trilhas alaranjadas
+P100,N,N,b,
+P101,O,O,b,manchas claras/alaranjadas
+P102,N,N,b,faixa entre talhoes
+P103,O,O,b,2008 tom claro uniforme; 2025 poligono claro com sulcos
+P104,N,N,a,
+P105,N,N,b,
+P106,O,O,m,mosaico de talhoes
+P107,N,N,a,
+P108,N,N,b,2008 tom claro uniforme
+P109,N,N,a,
+P110,N,N,b,grade de aceiros

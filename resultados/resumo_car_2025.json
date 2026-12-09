@@ -1,0 +1,65 @@
+{
+  "ano_raster": 2025,
+  "colecao": "MapBiomas Coleção 11 (cobertura 30 m)",
+  "imoveis_total": 10942,
+  "imoveis_por_status": {
+    "AT": 10875,
+    "CA": 63,
+    "PE": 4
+  },
+  "imoveis_AT_PE": 10879,
+  "geometrias_corrigidas": 6,
+  "area_municipio_ibge_ha": 456194.12862854416,
+  "area_uniao_imoveis_AT_PE_ha": 367364.9696342299,
+  "area_uniao_AT_PE_dentro_municipio_ha": 358804.8003822178,
+  "sobreposicao_entre_imoveis_AT_PE_ha": 41580.938487926906,
+  "cobertura_2025_municipio_ha": {
+    "vegetacao_nativa": 274916.8429660448,
+    "agropecuaria": 162080.86242111793,
+    "nao_vegetado": 12069.663086584835,
+    "agua": 7129.305534941672,
+    "sem_grupo": 0.0
+  },
+  "cobertura_2025_dentro_uniao_AT_PE_no_municipio_ha": {
+    "vegetacao_nativa": 218856.80258502948,
+    "agropecuaria": 135276.39686154306,
+    "nao_vegetado": 3906.6599709831085,
+    "agua": 765.380837363822,
+    "sem_grupo": 0.0
+  },
+  "vn_2025_pct_municipio": 60.26278985120537,
+  "vn_2025_pct_dentro_uniao_AT_PE": 60.99598836113398,
+  "por_imovel_AT_PE_vn_2025_pct": {
+    "mediana": 51.30284792891234,
+    "media": 47.74254166351356,
+    "q25": 9.012188860465193,
+    "q75": 79.98104315682036,
+    "imoveis_vn_abaixo_20pct": 3337,
+    "imoveis_vn_zero": 1807
+  },
+  "por_faixa_modulos_fiscais": {
+    "acima de 4 MF": {
+      "imoveis": 118,
+      "mediana_vn_2025_pct": 78.72787762326385,
+      "soma_area_imoveis_ha": 49929.55052755302,
+      "soma_vn_2025_ha_sem_dissolver": 36646.8682850929
+    },
+    "até 4 MF": {
+      "imoveis": 10761,
+      "mediana_vn_2025_pct": 50.96054664468775,
+      "soma_area_imoveis_ha": 359016.3575946038,
+      "soma_vn_2025_ha_sem_dissolver": 204136.25012759818
+    }
+  },
+  "por_tipo": {
+    "AST": {
+      "imoveis": 38,
+      "mediana_vn_2025_pct": 68.46818527415692
+    },
+    "IRU": {
+      "imoveis": 10841,
+      "mediana_vn_2025_pct": 51.26369986478976
+    }
+  },
+  "imoveis_pequenos_menos_1ha_AT_PE": 288
+}

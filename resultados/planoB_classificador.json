@@ -1,0 +1,33 @@
+{
+ "metricas": {
+  "blocos_teste": 16,
+  "blocos_total": 55,
+  "acuracia_2025_holdout": 0.9294333333333333,
+  "precisao_nativa": 0.9481915371672816,
+  "revocacao_nativa": 0.9415986052159113,
+  "f1_nativa": 0.9448835707739732,
+  "matriz_confusao[[TN,FP],[FN,TP]]": [
+   [
+    97367,
+    9915
+   ],
+   [
+    11255,
+    181463
+   ]
+  ],
+  "prevalencia_nativa_teste": 0.6423933333333334
+ },
+ "municipio": {
+  "pixels_validos_2008_%": 98.64096338517577,
+  "pixels_validos_2025_%": 99.99750251829406,
+  "nativa_est_2008_ha_nos_validos": 267122.57562881865,
+  "area_validos_2008_ha": 450000.6121640052,
+  "nativa_est_2008_pct": 59.36049161005683,
+  "oficial_2008_pct": 70.721552534838,
+  "nativa_est_2025_ha_nos_validos": 274530.1206197555,
+  "nativa_est_2025_pct": 60.17997301241574,
+  "oficial_2025_pct": 60.26392916877656,
+  "mapbiomas_2025_pct_nos_pixels_validos_2008": 60.91080825429598
+ }
+}

@@ -1,0 +1,12 @@
+Cobertura da terra por imóvel do CAR em Petrolina-PE
+Copyright 2026 Marllon Wallas.
+
+Este produto inclui código sob a licença Apache-2.0 (arquivo LICENSE).
+
+Dados de terceiros (não redistribuídos aqui; cada fonte tem sua licença):
+- MapBiomas, Coleção 11 (cobertura e uso da terra): CC BY 4.0. MapBiomas Alerta: licença a conferir no portal do Alerta. Cite: "MapBiomas Brasil, Coleção 11 da Série Anual de Mapas de Cobertura e Uso da Terra do Brasil, acessada em dezembro de 2026 em https://brasil.mapbiomas.org". Raster de 2025 lido de uma cópia pública (Hugging Face, `sullyrex/mapbiomas-cog`).
+- Índice de vegetação natural a 1 km derivado do MapBiomas (Coleção 10): Zenodo, registro 24111915.
+- SICAR / Serviço Florestal Brasileiro (perímetros do CAR), INPE/TerraBrasilis (PRODES), ANA (Atlas Irrigação), IBGE (malha municipal).
+- Imagens Landsat (USGS) e Sentinel-2 (Copernicus/ESA), acessadas pelo Microsoft Planetary Computer.
+
+Os arquivos agregados em `resultados/` derivam de dados MapBiomas CC BY 4.0 (recortados para Petrolina, com classes agrupadas e cálculos próprios) e são distribuídos sob CC BY 4.0, com atribuição ao MapBiomas e indicação dessas alterações. A estimativa de 2008 é própria e não é dado do MapBiomas.

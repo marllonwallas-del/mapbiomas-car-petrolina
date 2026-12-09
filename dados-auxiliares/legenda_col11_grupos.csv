@@ -1,0 +1,33 @@
+classe,nome_pt,grupo
+3,Formação Florestal,vegetacao_nativa
+4,Formação Savânica,vegetacao_nativa
+5,Mangue,vegetacao_nativa
+6,Floresta Alagável,vegetacao_nativa
+7,Savana Alagada (beta),vegetacao_nativa
+11,Campo Alagado e Área Pantanosa,vegetacao_nativa
+12,Formação Campestre,vegetacao_nativa
+29,Afloramento Rochoso,vegetacao_nativa
+32,Apicum,vegetacao_nativa
+49,Restinga Arbórea,vegetacao_nativa
+50,Restinga Herbácea ou Arbustiva,vegetacao_nativa
+77,Formação Herbáceo Arbustiva,vegetacao_nativa
+9,Silvicultura,agropecuaria
+15,Pastagem,agropecuaria
+20,Cana,agropecuaria
+21,Mosaico de Usos,agropecuaria
+35,Dendê,agropecuaria
+39,Soja,agropecuaria
+40,Arroz,agropecuaria
+41,Outras Lavouras Temporárias,agropecuaria
+46,Café,agropecuaria
+47,Citrus,agropecuaria
+48,Outras Lavouras Perenes,agropecuaria
+62,Algodão (beta),agropecuaria
+23,"Praia, Duna e Areal",nao_vegetado
+24,Área Urbanizada,nao_vegetado
+25,Outras Áreas não Vegetadas,nao_vegetado
+30,Mineração,nao_vegetado
+75,Usina Fotovoltaica (beta),nao_vegetado
+91,Parque eólico (beta),nao_vegetado
+31,Aquicultura,agua
+33,"Rio, Lago e Oceano",agua

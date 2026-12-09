@@ -1,0 +1,35 @@
+{
+ "todos_AT_PE": {
+  "imoveis": 10879,
+  "lavouras_2025_ha_soma_sem_dissolver": 51607.96151331013,
+  "lavouras_sobre_nativa2008est_ha_soma_sem_dissolver": 6234.975205376042,
+  "lavouras_ndmi_umido_ha_soma_sem_dissolver": 37684.708078091906,
+  "imoveis_com_lavoura_ge_1ha": 2079,
+  "imoveis_com_lavoura_sobre_nativa2008est_ge_1ha": 720
+ },
+ "ate_4_MF": {
+  "imoveis": 10761,
+  "lavouras_2025_ha_soma_sem_dissolver": 47397.90136381828,
+  "lavouras_sobre_nativa2008est_ha_soma_sem_dissolver": 5882.628259026345,
+  "lavouras_ndmi_umido_ha_soma_sem_dissolver": 34627.793042890466,
+  "imoveis_com_lavoura_ge_1ha": 2032,
+  "imoveis_com_lavoura_sobre_nativa2008est_ge_1ha": 687
+ },
+ "acima_4_MF": {
+  "imoveis": 118,
+  "lavouras_2025_ha_soma_sem_dissolver": 4210.060149491847,
+  "lavouras_sobre_nativa2008est_ha_soma_sem_dissolver": 352.3469463496967,
+  "lavouras_ndmi_umido_ha_soma_sem_dissolver": 3056.9150352014462,
+  "imoveis_com_lavoura_ge_1ha": 47,
+  "imoveis_com_lavoura_sobre_nativa2008est_ge_1ha": 33
+ },
+ "lavouras_2025_municipio_ha": 40937.415546118464,
+ "lavouras_2025_uniao_AT_PE_ha": 37771.37590200092,
+ "lavouras_sobre_nativa2008est_municipio_ha": 5394.949335099217,
+ "lavouras_sobre_nativa2008est_uniao_AT_PE_ha": 4943.109375842408,
+ "lavouras_ndmi_umido_municipio_ha": 29471.628078806676,
+ "lavouras_ndmi_umido_uniao_AT_PE_ha": 27361.852381470824,
+ "classe_41_municipio_ha": 5877.3779296875,
+ "classe_48_municipio_ha": 35059.8515625,
+ "lavouras_ndmi_umido_municipio_raster_ha": 29471.2734375
+}

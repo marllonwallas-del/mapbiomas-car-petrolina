@@ -1,0 +1,66 @@
+{
+ "supressao_est": [
+  3916,
+  206022
+ ],
+ "alerta_ge03": [
+  488,
+  136140
+ ],
+ "prodes_ge1": [
+  3338,
+  264212
+ ],
+ "nativa_lt20_2025": [
+  3337,
+  38639
+ ],
+ "alerta E supressao": [
+  382,
+  113554
+ ],
+ "prodes E supressao": [
+  2317,
+  177422
+ ],
+ "alerta OU prodes": [
+  3394,
+  267342
+ ],
+ "dois_ou_mais(supressao,alerta,nativa<20)": [
+  1435,
+  128741
+ ],
+ "dois_ou_mais(supressao,prodes,nativa<20)": [
+  2961,
+  187108
+ ],
+ "alerta e nao supressao": [
+  106,
+  22586
+ ],
+ "supressao e nao alerta": [
+  3534,
+  92469
+ ],
+ "lavoura sobre nativa2008est >=1ha": [
+  720,
+  147025
+ ],
+ "lavoura >=1ha": [
+  2079,
+  175691
+ ],
+ "acima4": {
+  "alerta_ge03": 35,
+  "prodes_ge1": 85,
+  "lavouras_ha": 4210,
+  "lav_sobre_nat08": 352
+ },
+ "ate4": {
+  "alerta_ge03": 453,
+  "prodes_ge1": 3253,
+  "lavouras_ha": 47398,
+  "lav_sobre_nat08": 5883
+ }
+}

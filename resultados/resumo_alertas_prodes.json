@@ -1,0 +1,96 @@
+{
+ "alerta_bruto_bbox": 540,
+ "alerta_status": {
+  "published": 539,
+  "cancelled": 1
+ },
+ "alertas_publicados_municipio": 539,
+ "area_alertas_dissolvida_municipio_ha": 6155.919186762809,
+ "area_alertas_soma_municipio_ha": 6157.445715395926,
+ "alertas_por_ano": {
+  "2020": 4,
+  "2021": 91,
+  "2022": 162,
+  "2023": 39,
+  "2024": 56,
+  "2025": 54,
+  "2026": 133
+ },
+ "area_dissolvida_por_ano_ha": {
+  "2020": 14.295976073106564,
+  "2021": 786.7757252085771,
+  "2022": 1570.5581269757968,
+  "2023": 449.4231684648617,
+  "2024": 786.4976145828149,
+  "2025": 732.4440336357218,
+  "2026": 1816.9287458935894
+ },
+ "fontes": {
+  "SAD-CAATINGA": 468,
+  "PRODES-CAATINGA": 70,
+  "PRODES-CAATINGA,SAD-CAATINGA": 1
+ },
+ "periodo": [
+  "2020-10-01",
+  "2026-05-01"
+ ],
+ "publicado_ate": "2026-12-07",
+ "alertas_que_tocam_AT_PE": 525,
+ "area_alerta_dentro_uniao_AT_PE_ha": 5760.148048855639,
+ "area_alerta_fora_de_qualquer_imovel_ha": 357.74076863199485,
+ "alertas_fora_de_qualquer_imovel": 12,
+ "alertas_que_tocam_algum_imovel_qualquer_status": 527,
+ "imoveis_AT_PE_com_pelo_menos_um_alerta": 748,
+ "imoveis_AT_PE_com_alerta_sobreposicao_ge_0_3ha": 487,
+ "alertas_com_sobreposicao_ge_0_3ha": 512,
+ "prodes_classes_bbox": {
+  "DESMATAMENTO": 12607,
+  "RESERVATORIO": 73
+ },
+ "prodes_poligonos_municipio": 12607,
+ "prodes_anos": [
+  2004,
+  2006,
+  2008,
+  2010,
+  2011,
+  2013,
+  2014,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "prodes_pos2008_area_dissolvida_ha": 35324.0260362915,
+ "prodes_pos2008_poligonos": 7984,
+ "prodes_area_por_ano_ha": {
+  "2004": 19275.087945287727,
+  "2006": 2950.807431375774,
+  "2008": 5327.027395064314,
+  "2010": 2615.7002044181077,
+  "2011": 4205.591582404503,
+  "2013": 4557.040249403223,
+  "2014": 1485.7200182621973,
+  "2016": 2784.8014983576754,
+  "2017": 859.6838248246268,
+  "2018": 1565.5352026536752,
+  "2019": 1170.8241351922975,
+  "2020": 1785.7389233382762,
+  "2021": 2501.695952048584,
+  "2022": 2077.8046322260248,
+  "2023": 2989.0359901683682,
+  "2024": 4109.547718239806,
+  "2025": 2632.5710241060146
+ },
+ "prodes_pos2008_dentro_uniao_AT_PE_ha": 29491.94142368133,
+ "prodes_pos2008_imoveis_AT_PE_tocados": 5848,
+ "prodes_pos2008_imoveis_AT_PE_ge_1ha": 3338,
+ "alerta_x_prodes_pos2008_interseccao_ha": 4811.158328813607,
+ "alerta_area_dissolvida_ha_ref": 6155.919186762809
+}

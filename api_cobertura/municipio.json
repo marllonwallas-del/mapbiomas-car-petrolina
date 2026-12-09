@@ -1,0 +1,12 @@
+{
+ "municipio": "Petrolina", "ibge": "2611101",
+ "fonte_nivel_2025": "MapBiomas Coleção 11 (CC BY 4.0)",
+ "vegetacao_nativa_municipio_pct": {"1985": 80.0, "2008": 70.7, "2025": 60.3},
+ "vegetacao_nativa_2025_dentro_uniao_AT_PE_ha": 218857,
+ "estimativa_complementar_2008_nao_mapbiomas": {"vegetacao_nativa_2008_municipio_pct": 70.6, "vegetacao_nativa_2008_uniao_AT_PE_pct": 71.6},
+ "alertas_mapbiomas_alerta_publicados": 539,
+ "alertas_area_dissolvida_ha": 6156,
+ "prodes_caatinga_pos2008_area_dissolvida_ha": 35324,
+ "lavouras_proxy_irrigacao_2025_municipio_ha": 40937,
+ "aviso": "Ver proposta: 2008 por imóvel e irrigação por imóvel são estimativas/proxies, não dado MapBiomas de irrigação."
+}
